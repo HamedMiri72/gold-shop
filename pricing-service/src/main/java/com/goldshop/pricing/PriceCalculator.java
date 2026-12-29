@@ -1,8 +1,12 @@
 package com.goldshop.pricing;
 
+import org.springframework.stereotype.Component;
+
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 
+
+@Component
 public class PriceCalculator {
 
 
